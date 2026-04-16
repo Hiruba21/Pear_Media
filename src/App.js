@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import './App.css';
 import Navbar from './components/Navbar';
 import WorkflowText from './components/WorkflowText';
 import WorkflowImage from './components/WorkflowImage';
